@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Agendamento de Transporte</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="homepage.css">
 
   <!-- Icons -->
   <link rel="stylesheet"
@@ -26,40 +26,55 @@
 
     <ul class="menu">
 
-      <li>
-        <i class="fa-solid fa-house"></i>
-        Início
-      </li>
+     <li>
+  <a href="inicio.html">
+    <i class="fa-solid fa-house"></i>
+    Início
+  </a>
+  <li class="active">
+  <a href="homepage.html">
+    <i class="fa-regular fa-calendar"></i>
+    Agendar
+  </a>
+</li>
 
-      <li class="active">
-        <i class="fa-regular fa-calendar"></i>
-        Agendar
-      </li>
+<li>
+  <a href="minhas-viagens.html">
+    <i class="fa-solid fa-car"></i>
+    Minhas viagens
+  </a>
+</li>
 
-      <li>
-        <i class="fa-solid fa-car"></i>
-        Minhas viagens
-      </li>
+<li class="emergency">
+  <a href="emergencia.html">
+    <i class="fa-solid fa-triangle-exclamation"></i>
+    Emergência
+  </a>
+</li>
 
-      <li class="emergency">
-        <i class="fa-solid fa-triangle-exclamation"></i>
-        Emergência
-      </li>
+<li>
+  <a href="acompanhantes.html">
+    <i class="fa-solid fa-users"></i>
+    Acompanhantes
+  </a>
+</li>
 
-      <li>
-        <i class="fa-solid fa-users"></i>
-        Acompanhantes
-      </li>
+<li>
+  <a href="perfil.html">
+    <i class="fa-regular fa-user"></i>
+    Perfil
+  </a>
+</li>
 
-      <li>
-        <i class="fa-regular fa-user"></i>
-        Perfil
-      </li>
+<li>
+  <a href="ajuda.html">
+    <i class="fa-regular fa-circle-question"></i>
+    Ajuda
+  </a>
+</li>
+</li>
 
-      <li>
-        <i class="fa-regular fa-circle-question"></i>
-        Ajuda
-      </li>
+      
 
     </ul>
 
@@ -83,11 +98,15 @@
         <h3>Escolha a data e o horário</h3>
 
         <div class="calendar-header">
-          <button><i class="fa-solid fa-chevron-left"></i></button>
+          <button id="prevMonth">
+          <i class="fa-solid fa-chevron-left"></i>
+          </button>
 
-          <span>Maio 2025</span>
+        <span id="monthYear">Maio 2026</span>
 
-          <button><i class="fa-solid fa-chevron-right"></i></button>
+          <button id="nextMonth">
+         <i class="fa-solid fa-chevron-right"></i>
+         </button>
         </div>
 
         <div class="weekdays">
@@ -222,7 +241,7 @@
 
 </div>
 
-<script src="script.js"></script>
+<script src="homepage1.js"></script>
 
 </body>
 </html>

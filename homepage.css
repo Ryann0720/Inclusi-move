@@ -25,6 +25,15 @@ body{
 
 /* SIDEBAR */
 
+/*.sidebar{
+  width:260px;
+  background:#001b67;
+  color:white;
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}*/
 .sidebar{
   width:260px;
   background:#001b67;
@@ -33,6 +42,9 @@ body{
   display:flex;
   flex-direction:column;
   justify-content:space-between;
+
+  border:2px solid white;
+  border-radius:20px;
 }
 
 .logo{
@@ -43,6 +55,8 @@ body{
   font-weight:bold;
   margin-bottom:40px;
 }
+
+/* MENU CLICÁVEL */
 
 .menu{
   list-style:none;
@@ -59,29 +73,86 @@ body{
   transition:0.3s;
 }
 
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:22px;
+  font-weight:bold;
+  margin-bottom:40px;
+  color:#a5a6a8;
+}
+
+.menu li{
+  padding:15px;
+  border-radius:12px;
+  margin-bottom:10px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  transition:0.3s;
+  color:#cbcdd1;
+}
+
 .menu li:hover{
-  background:#163ab3;
+  background:#f3f4f6;
 }
 
 .active{
   background:#2563eb;
+  color:white;
 }
 
 .emergency{
-  color:#ff4d4d;
+  color:#ef4444;
 }
 
 .logout{
   background:none;
   border:none;
-  color:#ff4d4d;
+  color:#ef4444;
   font-size:16px;
   cursor:pointer;
   display:flex;
   align-items:center;
   gap:10px;
 }
+/* Cor branca para os itens do menu */
 
+.menu li{
+    color: white;
+}
+
+/* Caso esteja usando links <a> */
+
+.menu li a{
+    color: white;
+    text-decoration: none;
+}
+
+/* Mantém branco quando passar o mouse */
+
+.menu li:hover,
+.menu li:hover a{
+    color: rgb(126, 138, 170);
+}
+
+/* Item selecionado */
+
+.active{
+    background: #2563eb;
+    color: white;
+}
+/* Emergência em vermelho */
+
+.menu li.emergency{
+    color: #ff4d4d;
+}
+
+.menu li.emergency a{
+    color: #ff4d4d;
+}
 /* MAIN */
 
 .main{
@@ -289,5 +360,4 @@ body{
   .time-box{
     width:100%;
   }
-
 }
